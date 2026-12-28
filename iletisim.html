@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İletişim — ANKA Digital Studio</title>
+  <meta name="description" content="Yeni bir proje, iş birliği ya da fikir için ANKA Digital Studio ile iletişime geçin." />
+
+
+  <link rel="icon" type="image/webp" href="img/favicon.webp" />
+<link rel="apple-touch-icon" href="img/favicon.webp" />
+<meta name="theme-color" content="#E65A17" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/iletisim.css" />
+</head>
+<body class="contact-page">
+
+  <div class="cursor-core" aria-hidden="true"></div>
+  <div class="cursor-halo" aria-hidden="true">
+    <span class="cursor-label"></span>
+  </div>
+
+  <div class="grain-overlay" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <img src="img/anka-logo.webp" alt="ANKA Digital Studio" class="preloader-logo" />
+      <div class="preloader-line"><span></span></div>
+    </div>
+  </div>
+
+  <!-- SABİT HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="index.html" class="brand magnetic" aria-label="Anka Digital Studio Ana Sayfa">
+        <img src="img/anka-logo.webp" alt="ANKA Digital Studio" class="brand-logo" />
+      </a>
+
+      <nav class="main-nav" aria-label="Ana menü">
+        <a href="hakkimizda.html" class="nav-link" style="--i: 1"><span>Hakkımızda</span></a>
+        <a href="hizmetler.html" class="nav-link" style="--i: 2"><span>Hizmetler</span></a>
+        <a href="projeler.html" class="nav-link" style="--i: 3"><span>Projeler</span></a>
+        <a href="iletisim.html" class="nav-link is-current" style="--i: 4"><span>İletişim</span></a>
+      </nav>
+
+      <a href="#proje-formu" class="cta-link cta-header magnetic">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Bize Ulaşın</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Menüyü aç" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav>
+      <a href="hakkimizda.html">Hakkımızda</a>
+      <a href="hizmetler.html">Hizmetler</a>
+      <a href="projeler.html">Projeler</a>
+      <a href="iletisim.html">İletişim</a>
+    </nav>
+  </div>
+
+  <!-- HERO (index.html ile aynı yay, eksen ve sahne) -->
+  <section class="contact-hero" id="top">
+    <div class="contact-hero-backdrop" aria-hidden="true">
+      <svg class="contact-arc-stage" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMin slice" fill="none">
+        <g class="contact-arc-group" id="contactArcGroup">
+          <path class="contact-arc-path" d="M 1030 -40 A 460 460 0 0 0 1480 480" stroke="#E65A17" stroke-width="3.5" stroke-linecap="round" />
+        </g>
+      </svg>
+
+      <div class="contact-bg-media">
+        <img src="img/iletisim-bg.webp" alt="" class="contact-bg-img" id="contactBgImg" />
+      </div>
+    </div>
+
+    <div class="contact-hero-inner">
+      <div class="contact-hero-copy">
+        <h1 class="hero-title contact-hero-title">
+          <span class="line-mask"><span class="line">Birlikte</span></span>
+          <span class="line-mask"><span class="line">iz bırakalım<span class="accent-square"></span></span></span>
+        </h1>
+        <p class="hero-subtitle contact-hero-sub">
+          Yeni bir proje, iş birliği ya da<br />fikir için buradayız.
+        </p>
+        <a href="#proje-formu" class="editorial-link magnetic" id="heroContactLink">
+          <span class="editorial-link-text">Bize ulaşın</span>
+          <span class="editorial-link-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+
+    <!-- İLETİŞİM FORMU & BİLGİLER -->
+    <section class="contact-main-section" id="proje-formu">
+      <div class="contact-glow" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Sol Sütun: Başlık + İletişim Bilgileri -->
+          <div class="contact-info-col reveal">
+            <h2 class="contact-main-title">
+              Projenizi<br />
+              konuşalım<span class="accent-square"></span>
+            </h2>
+
+            <p class="contact-lead">
+              Kısa bir not bırakın; hedefiniz ve takviminiz doğrultusunda size en uygun yol haritasıyla dönüş yapalım.
+            </p>
+
+            <div class="contact-details">
+              <div class="detail-item">
+                <span class="detail-label">E-posta</span>
+                <div class="detail-row">
+                  <a href="mailto:info@ankadigitalstudio.com" class="detail-value">info@ankadigitalstudio.com</a>
+                  <button type="button" class="copy-btn" data-copy="info@ankadigitalstudio.com" aria-label="E-postayı kopyala">Kopyala</button>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <span class="detail-label">Telefon</span>
+                <div class="detail-row">
+                  <a href="tel:+905416745826" class="detail-value">+90 (541) 674 58 26</a>
+                  <button type="button" class="copy-btn" data-copy="+905416745826" aria-label="Telefonu kopyala">Kopyala</button>
+                </div>
+              </div>
+
+              <div class="detail-item">
+                <span class="detail-label">Konum</span>
+                <div class="detail-row">
+                  <span class="detail-value detail-location">Tekirdağ, Türkiye</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sağ Sütun: Modern Form -->
+          <div class="contact-form-col reveal" style="--delay: 0.12s">
+            <form id="contactPageForm" class="studio-form" novalidate>
+              <div class="form-row-2">
+                <div class="field">
+                  <input type="text" id="fullName" name="fullName" required placeholder=" " />
+                  <label for="fullName">Ad Soyad *</label>
+                </div>
+                <div class="field">
+                  <input type="text" id="company" name="company" placeholder=" " />
+                  <label for="company">Marka / Şirket</label>
+                </div>
+              </div>
+
+              
+
+              <div class="field-group">
+                <span class="field-group-label">İlgilendiğiniz hizmet</span>
+                <div class="service-chips" role="group" aria-label="Hizmet seçimi">
+                  <button type="button" class="chip is-selected" data-value="Sosyal Medya Yönetimi">Sosyal Medya</button>
+                  <button type="button" class="chip" data-value="Kreatif Prodüksiyon">Prodüksiyon</button>
+                  <button type="button" class="chip" data-value="Grafik Tasarım">Grafik Tasarım</button>
+                  <button type="button" class="chip" data-value="Dijital Reklam">Dijital Reklam</button>
+                  <button type="button" class="chip" data-value="Web Tasarım & Yazılım">Web &amp; Yazılım</button>
+                  <button type="button" class="chip" data-value="Influencer Marketing">Influencer</button>
+                </div>
+                <input type="hidden" id="selectedServices" name="services" value="Sosyal Medya Yönetimi" />
+              </div>
+
+              <div class="field field-textarea">
+                <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+                <label for="message">Mesajınız *</label>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="send-pill magnetic" id="submitBtn">
+                  <span>Mesaj gönder</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </button>
+                <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SOSYAL MEDYADA ANKA -->
+    <section class="social-band" id="sosyal">
+      <div class="container">
+        <div class="social-band-inner reveal">
+          <h2 class="social-band-title">
+            Sosyal medyada Anka<span class="accent-square"></span>
+          </h2>
+          <span class="social-band-line" aria-hidden="true"></span>
+          <div class="social-band-links">
+            <a href="https://www.instagram.com/ankadigital.studio?utm_source=ig_web_button_share_sheet&amp;fqnt=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="band-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="https://www.tiktok.com/@anka.dijital.studio?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="band-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+              </svg>
+            </a>
+            <a href="https://www.threads.com/@ankadigital.studio" target="_blank" rel="noopener noreferrer" aria-label="Threads" class="band-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 12a7 7 0 1 0-3.2 5.9" />
+                <path d="M15.5 11.5c0-2-1.2-3.5-3.3-3.5-2.1 0-3.7 1.6-3.7 4s1.5 4 3.6 4c2.8 0 4.6-1.7 4.6-4.2 0-3.8-2.8-6.8-6.8-6.8" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <section class="cta-footer-section contact-footer-only">
+      <div class="container">
+        <footer class="site-footer">
+          <a href="index.html" class="brand brand-light">
+            <img src="img/anka-logo.webp" alt="ANKA Digital Studio" class="brand-logo" />
+          </a>
+          <nav class="footer-nav" aria-label="Alt menü">
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="hizmetler.html">Hizmetler</a>
+            <a href="projeler.html">Projeler</a>
+            <a href="iletisim.html">İletişim</a>
+            <span class="footer-nav-divider" aria-hidden="true"></span>
+            <a href="kvkk.html" class="footer-legal-link">KVKK &amp; Gizlilik</a>
+          </nav>
+          <div class="footer-socials">
+            <span class="social-divider" aria-hidden="true"></span>
+            <a href="https://www.instagram.com/ankadigital.studio?utm_source=ig_web_button_share_sheet&amp;fqnt=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="https://www.tiktok.com/@anka.dijital.studio?is_from_webapp=1&amp;sender_device=pc" target="_blank" rel="noopener noreferrer" aria-label="TikTok" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+              </svg>
+            </a>
+            <a href="https://www.threads.com/@ankadigital.studio" target="_blank" rel="noopener noreferrer" aria-label="Threads" class="social-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 12a7 7 0 1 0-3.2 5.9" />
+                <path d="M15.5 11.5c0-2-1.2-3.5-3.3-3.5-2.1 0-3.7 1.6-3.7 4s1.5 4 3.6 4c2.8 0 4.6-1.7 4.6-4.2 0-3.8-2.8-6.8-6.8-6.8" />
+              </svg>
+            </a>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="js/iletisim.js"></script>
+</body>
+</html>
